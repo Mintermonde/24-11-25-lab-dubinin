@@ -1,0 +1,14 @@
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\bin\Debug\net9.0\24-11-25-lab-1.exe
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\bin\Debug\net9.0\24-11-25-lab-1.deps.json
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\bin\Debug\net9.0\24-11-25-lab-1.runtimeconfig.json
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\bin\Debug\net9.0\24-11-25-lab-1.dll
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\bin\Debug\net9.0\24-11-25-lab-1.pdb
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\obj\Debug\net9.0\24-11-25-lab-1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\obj\Debug\net9.0\24-11-25-lab-1.AssemblyInfoInputs.cache
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\obj\Debug\net9.0\24-11-25-lab-1.AssemblyInfo.cs
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\obj\Debug\net9.0\24-11-25-lab-1.csproj.CoreCompileInputs.cache
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\obj\Debug\net9.0\24-11-25-lab-1.dll
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\obj\Debug\net9.0\refint\24-11-25-lab-1.dll
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\obj\Debug\net9.0\24-11-25-lab-1.pdb
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\obj\Debug\net9.0\24-11-25-lab-1.genruntimeconfig.cache
+C:\Users\h123\source\repos\24-11-25-lab-1\24-11-25-lab-1\obj\Debug\net9.0\ref\24-11-25-lab-1.dll
